@@ -1,0 +1,6 @@
+{
+  "appId": "com.devjoshua.naijamusic",
+  "appName": "Naija Music",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
